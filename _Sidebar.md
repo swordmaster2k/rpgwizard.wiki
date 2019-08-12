@@ -32,10 +32,10 @@
 ***
 
 * [**Default Systems**]()
-  * [**Setup Process**](https://github.com/swordmaster2k/rpgwizard/wiki/Setting-up-the-Default-Systems)
-  * [**Title Screen**](https://github.com/swordmaster2k/rpgwizard/wiki/Title-Screen)
-  * [**Dialog Window**](https://github.com/swordmaster2k/rpgwizard/wiki/Dialog-Window)
-  * [**Battle System**](https://github.com/swordmaster2k/rpgwizard/wiki/Battle-System)
+  * [Setup Process](https://github.com/swordmaster2k/rpgwizard/wiki/Setting-up-the-Default-Systems)
+  * [Title Screen](https://github.com/swordmaster2k/rpgwizard/wiki/Title-Screen)
+  * [Dialog Window](https://github.com/swordmaster2k/rpgwizard/wiki/Dialog-Window)
+  * [Battle System](https://github.com/swordmaster2k/rpgwizard/wiki/Battle-System)
 
 ***
 
