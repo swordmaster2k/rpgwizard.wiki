@@ -22,7 +22,7 @@
 ***
 * [**Programming Guide**]()
   * [**Introduction to JavaScript**](https://github.com/swordmaster2k/rpgwizard/wiki/Introduction-to-JavaScript)
-  * [**Asset Management](https://github.com/swordmaster2k/rpgwizard/wiki/Asset-Management)
+  * [**Asset Management**](https://github.com/swordmaster2k/rpgwizard/wiki/Asset-Management)
   * [**Displaying Dialog**]()
   * [**Global Variables**]()
   * [**Working with Graphics**]()
