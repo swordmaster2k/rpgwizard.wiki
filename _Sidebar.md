@@ -1,7 +1,13 @@
-* [Home](https://github.com/swordmaster2k/rpgwizard/wiki)
-* [Getting Started]()
+* [**Home**](https://github.com/swordmaster2k/rpgwizard/wiki)
+
+***
+
+* [**Getting Started**]()
   * [Trying Out the Demo](https://github.com/swordmaster2k/rpgwizard/wiki/Trying-Out-the-Demo)
-* [Your First Game]()
+
+***
+
+* [**Your First Game**]()
   * [Creating an Animation](https://github.com/swordmaster2k/rpgwizard/wiki/Creating-an-Animation)
   * [Creating a Character](https://github.com/swordmaster2k/rpgwizard/wiki/Creating-a-Character)
   * [Creating a Tileset](https://github.com/swordmaster2k/rpgwizard/wiki/Creating-a-Tileset)
