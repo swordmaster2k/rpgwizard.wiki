@@ -20,6 +20,7 @@
   * [Creating an Inventory Item](https://github.com/swordmaster2k/rpgwizard/wiki/Creating-an-Inventory-Item)
 
 ***
+
 * [**Programming Guide**]()
   * [Introduction to JavaScript](https://github.com/swordmaster2k/rpgwizard/wiki/Introduction-to-JavaScript)
   * [Asset Management](https://github.com/swordmaster2k/rpgwizard/wiki/Asset-Management)
