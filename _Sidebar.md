@@ -21,6 +21,7 @@
 
 ***
 * [**Programming Guide**]()
+  * [**Introduction to JavaScript**](https://github.com/swordmaster2k/rpgwizard/wiki/Introduction-to-JavaScript)
 
 ***
 
