@@ -1,5 +1,9 @@
 # Summary
-This part of the tutorial is a bit-size introduction to the JavaScript programming language, and covers most of the basics. JavaScript is a very popular language and is used throughout the web, for example the page you reading right now uses it! If you are completely new to programming some of the concepts here might be hard to grasp at first. So I'd highly recommend looking over some of the resources from the additional reading section. As this tutorial series progresses we will explain any new concepts that are not covered in this light introduction. Now get ready and strap yourself in for some JavaScript programming!
+This part of the tutorial is a bit-size introduction to the JavaScript programming language, and covers most of the basics. JavaScript is a very popular language and is used throughout the web, for example the page you reading right now uses it!
+
+If you are completely new to programming some of the concepts here might be hard to grasp at first. So I'd highly recommend looking over some of the resources from the additional reading section.
+
+As this tutorial series progresses we will explain any new concepts that are not covered in this light introduction. Now get ready and strap yourself in for some JavaScript programming!
 
 # Syntax
 JavaScript statements are separated by semicolons, and programs are made up of a series of statements called "instructions" that tell a computer what to do. A programming language provides us with a means of describing something to a computer, without one a computer is not much smarter than a light bulb.
