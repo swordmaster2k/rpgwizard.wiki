@@ -1,13 +1,15 @@
+***
+
 * [**Home**](https://github.com/swordmaster2k/rpgwizard/wiki)
 
 ***
 
-* [**Getting Started**]()
+* **Getting Started**
   * [Trying Out the Demo](https://github.com/swordmaster2k/rpgwizard/wiki/Trying-Out-the-Demo)
 
 ***
 
-* [**Your First Game**]()
+* **Your First Game**
   * [Creating an Animation](https://github.com/swordmaster2k/rpgwizard/wiki/Creating-an-Animation)
   * [Creating a Character](https://github.com/swordmaster2k/rpgwizard/wiki/Creating-a-Character)
   * [Creating a Tileset](https://github.com/swordmaster2k/rpgwizard/wiki/Creating-a-Tileset)
@@ -21,7 +23,7 @@
 
 ***
 
-* [**Programming Guide**]()
+* **Programming Guide**
   * [Introduction to JavaScript](https://github.com/swordmaster2k/rpgwizard/wiki/Introduction-to-JavaScript)
   * [Asset Management](https://github.com/swordmaster2k/rpgwizard/wiki/Asset-Management)
   * [Displaying Dialog](https://github.com/swordmaster2k/rpgwizard/wiki/Displaying-Dialog)
@@ -31,7 +33,7 @@
 
 ***
 
-* [**Default Systems**]()
+* **Default Systems**
   * [Setup Process](https://github.com/swordmaster2k/rpgwizard/wiki/Setting-up-the-Default-Systems)
   * [Title Screen](https://github.com/swordmaster2k/rpgwizard/wiki/Title-Screen)
   * [Dialog Window](https://github.com/swordmaster2k/rpgwizard/wiki/Dialog-Window)
