@@ -1,5 +1,14 @@
+# What are Global Variables
+A global variable is any piece of information that we wish to be able to share across programs in the engine. By default any variable that you define in a program cannot exist outside of it, for example if you define **myvar1** in a program and try to access it in another it will be **undefined** as it doesn't exist in the other programs **scope**.
+
+In order to access variables across programs you need to store them globally via the RPGcode API which provides functions for storing and removing global variables.
+
+Global variables are very useful for storing **state**, e.g. has a player reached a certain stage in the game, what name did the player choose, etc. Anything that you need to remember longterm in your game could live in a global variable.
+
 # Using Global Variables
-Sometimes we want to be able to share the state of something in game across programs. A good example would be a custom inventory or progression system, we want to be able to keep track of this kind of information in a permanent way. Up until this point any variables you declared in your programs ceased to exist after a program ended, they were local to your program, Another type of variable we can use in the engine is the **global variable**, these can be accessed across programs until they are explictly removed. They can be used to hold all sorts of things: booleans, strings, objects, functions, etc. Global variables can be created and accessed using the unique string associated with them with calls to **rpgcode.setGlobal** and **rpgcode.getGlobal**:
+Before we can read a global variable we must first set its value using [rpgcode.setGlobal](http://rpgwizard.org/tutorials/rpgcode_api_reference/RPGcode.html#setGlobal), which accepts a unique ID for the variable, and its value. A global variable can be any JavaScript type, e.g. a number, boolean, string, object, etc. the engine does not restrict what the value is.
+
+Once a global variable has been set you can access its value using [rpgcode.getGlobal](http://rpgwizard.org/tutorials/rpgcode_api_reference/RPGcode.html#getGlobal), if the global variable does not exist then **undefined** will be returned. To update a global variable simply call **setGlobal** again with the new value.
 
 ```javascript
 // Reference to the global name, saves on typos!
@@ -15,58 +24,12 @@ var isSwordActive = rpgcode.getGlobal("swordActive");
 rpgcode.setGlobal(swordActive, true);
 ```
 
-A more complete example of how global variables can be used in a game:
+# Removing Global Variables
+> IMPORTANT: Once you are done with a global variable it is good practice to remove it from the engine in order to save space in memory. The RPGWizard will not remove global variables itself as it cannot determine how important they may be.
+
+To remove a global variable from the engine you simply need to call [rpgcode.removeGlobal](http://rpgwizard.org/tutorials/rpgcode_api_reference/RPGcode.html#removeGlobal).
 
 ```javascript
-/*
- * Example of how to retrieve and set the state of a user defined
- * global variable.
- */
-
-// Game assets used in this program
-var assets = {
-    "images": [
-        "mwin_small.png",
-        "sword_profile_1_small.png",
-    ]
-};
-
-// Reference to the global name, saves on typos!
-var swordActive = "swordActive";
-
-// Load up the assets we need for this program.
-rpgcode.loadAssets(assets, function() {
-   // Set the dialog box background image, and profile picture.
-   rpgcode.setDialogGraphics("sword_profile_1_small.png", "mwin_small.png");
-
-   // Set the global variable "swordActive" to the boolean value of false.
-   rpgcode.setGlobal(swordActive, false);
-
-   // Read the value of the global we just set.
-   var isSwordActive = rpgcode.getGlobal("swordActive");
-
-   // This will always be false.
-   if (isSwordActive === false) {
-      rpgcode.showDialog("You do not have the sword yet!");
-
-      // Wait 3 seconds then change the value.
-      rpgcode.delay(3000, function() {
-         // Set the global variable "swordActive" to the boolean value of true.
-         rpgcode.setGlobal(swordActive, true);
-
-         // Read the updated value of the global.
-         isSwordActive = rpgcode.getGlobal(swordActive);
-
-         // This will always be true.
-         if (isSwordActive === true) {
-            rpgcode.showDialog("You have the sword now!");
-         }
-
-         rpgcode.delay(3000, function() {
-            rpgcode.clearDialog();
-            rpgcode.endProgram();
-         });
-      });
-   }
-});
+// Removes the global variable from the engine.
+rpgcode.removeGlobal("swordActive");
 ```

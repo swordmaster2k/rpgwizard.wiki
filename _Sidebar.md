@@ -26,7 +26,6 @@
 * **Programming Guide**
   * [Introduction to JavaScript](https://github.com/swordmaster2k/rpgwizard/wiki/Introduction-to-JavaScript)
   * [Asset Management](https://github.com/swordmaster2k/rpgwizard/wiki/Asset-Management)
-  * [Displaying Dialog](https://github.com/swordmaster2k/rpgwizard/wiki/Displaying-Dialog)
   * [Global Variables](https://github.com/swordmaster2k/rpgwizard/wiki/Global-Variables)
   * [Working with Graphics](https://github.com/swordmaster2k/rpgwizard/wiki/Working-with-Graphics)
   * [Working with Canvases](https://github.com/swordmaster2k/rpgwizard/wiki/Working-with-Canvases)
