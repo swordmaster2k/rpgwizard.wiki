@@ -6,6 +6,7 @@ Start by using everything that you have learned up until this point to create a 
 
 ![](http://rpgwizard.org/tutorials/my_first_game/08_moving_between_boards/images/1.png)
 
+## Passable Vectors
 Now draw a closed vector around the door area, when you have finished drawing goto "Properties" ensure it is closed and change the type to "PASSABLE". The vector should then immediately change to a yellow colour, this tells use that it is a passable vector, meaning the character can walk through it. Passable vectors are useful for triggering events when character collides with them.
 
 ![](http://rpgwizard.org/tutorials/my_first_game/08_moving_between_boards/images/2.png)
@@ -14,6 +15,7 @@ When sending a character between boards it is useful to know the exact tile coor
 
 ![](http://rpgwizard.org/tutorials/my_first_game/08_moving_between_boards/images/3.png)
 
+## Creating a Board Link Event
 If you start up the game and walk towards the door you'll notice that absolutely nothing happens when you pass through the vector. This is because there is no event program associated with it yet that tells it to send you to the other board. To achieve this we are going to write a very simple program so goto File -> New -> New Program.
 
 ![](http://rpgwizard.org/tutorials/my_first_game/08_moving_between_boards/images/5.png)
@@ -23,3 +25,6 @@ Then type exactly what you see in the image below into the code editor and save 
 Now go back to the board editor, select the passable vector around the door. Under its properties set the "Event Program" to the one you just saved. If you start the game again and walk towards the door the event will trigger and you will arrive in the hall.
 
 ![](http://rpgwizard.org/tutorials/my_first_game/08_moving_between_boards/images/6.png)
+
+# Challenge
+> Try and add a link back from the hall board to your first board using another activation vector. Remember to look at the coordinates on your first board and try to pick one outside of the activation vector on that board.

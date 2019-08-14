@@ -18,3 +18,6 @@ Go through the process of creating an animation for each of the directions using
 From this point on setting up an NPC works much the same as configuring your first character. You can set the profile image and animations in exactly the same way. So be sure to set each NORTH, SOUTH, EAST, and WEST animation before moving on to the next part.
 
 ![](http://rpgwizard.org/tutorials/my_first_game/09_new_npc/images/5.png)
+
+# Challenge
+> The Evil Eye has no profile picture in the Graphics folder. Try making one yourself using an editing tool like paint or download a suitable image from the web.

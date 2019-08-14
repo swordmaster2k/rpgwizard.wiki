@@ -8,7 +8,7 @@ Switch to the layers tab and add a new layer above the current board layer. Then
 
 Select the bottom most layer i.e. "Floor", using the tileset we created change the board until it looks like this:
 
-![](Select the bottom most layer i.e. "Floor", using the tileset we created change the board until it looks like this:)
+![](http://rpgwizard.org/tutorials/my_first_game/06_new_layer/images/2.png)
 
 Now select the top most layer i.e. "Pillars", hide the "Floor" layer by toggling the show option and then add the top of the pillars to the "Pillars" layer.
 
@@ -21,3 +21,6 @@ When you combine both layers you should have something close to this:
 Start the game up and walk behind one of the pillars, your character should be below the top most layer:
 
 ![](http://rpgwizard.org/tutorials/my_first_game/06_new_layer/images/5.png)
+
+# Challenge
+> Play around with the other layer options, such as copying, moving up, and moving down, etc. They function like any other image editor.

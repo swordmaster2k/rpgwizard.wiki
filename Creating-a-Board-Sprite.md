@@ -10,16 +10,18 @@ The board sprite tool shares the same set of mouse commands as the board vector 
 
 ![](http://rpgwizard.org/tutorials/my_first_game/10_adding_board_sprites/images/2.png)
 
-Select the newly placed board sprite and goto the "Properties" tab. Use the drop down box to select the source sprite file to our NPC. Then replace the randomly generated ID with the text "evil-eye-1", we will use this ID later to refer to the board sprite in the engine.
+## Setting the Sprite File
+Select the newly placed board sprite and go to the "Properties" tab. Use the drop down box to select the source sprite file of our NPC. Then replace the randomly generated ID with the text "evil-eye-1", we will use this ID later to refer to the board sprite in our code.
 
 ![](http://rpgwizard.org/tutorials/my_first_game/10_adding_board_sprites/images/3.png)
 ![](http://rpgwizard.org/tutorials/my_first_game/10_adding_board_sprites/images/4.png)
 
-If you play the game now and walk into the room with sprite you'll notice that is just sits there. Like activation vectors board sprites don't interact with the charater unless they are told to. We're now going to add a simple program to the sprite to have it follow the character around the board. Goto File -> New -> New Program.
+If you play the game now and walk into the room with sprite you'll notice that is just sits there. Like activation vectors board sprites don't interact with the character unless they are told to. We are now going to add a simple program to the sprite to have it follow the character around the board. Go to **File > New -> New Program**.
 
 ![](http://rpgwizard.org/tutorials/my_first_game/10_adding_board_sprites/images/5.png)
 
-In order to bring the board sprite you're going to need to copy the chuck of code below into the code editor. Don't worry you don't need to understand it for this tutorial series. In simple terms it uses the characters current location to calculate how far it has to move to get closer. When you've copied this code save it to a file called "evil_eye.js".
+## Sprite Movement
+In order to bring the board sprite to life we are going to need to copy the chuck of code below into the code editor. Don't worry you don't need to understand it for this tutorial series. In simple terms it uses the characters current location to calculate how far it has to move to get closer. When you've copied this code save it to a file called "evil_eye.js".
 
 ```javascript
 // Get the player's current location on the screen.
@@ -34,7 +36,7 @@ if (location.layer === this.layer) {
         var distance = Math.sqrt(a * a + b * b); // Simple Pythagora's theorem.
 
         // Are we less than 160 pixels away and no closer than 32 pixels?
-        if (32 < distance && distance < 160) { 
+        if (32 < distance && distance < 160) {
             // Get the angle between us and the character in degrees.
             var dx = location.x - this.x;
             var dy = location.y - this.y;
@@ -56,3 +58,6 @@ if (location.layer === this.layer) {
 Now we'll attach it to the board sprite by setting its "Thread" property. The program we set here will be called every game frame and will progressively move the board sprite closer to the character if they are within about 5 tiles. If you start the game again the board sprite should slowly approach.
 
 ![](http://rpgwizard.org/tutorials/my_first_game/10_adding_board_sprites/images/7.png)
+
+# Challenge
+> Try experimenting with the variables in the simple character tracking program. See if you can make the NPC move faster or approach from a greater distance!
