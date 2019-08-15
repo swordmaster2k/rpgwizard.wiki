@@ -1,11 +1,13 @@
 ***
 
 * [**Home**](https://github.com/swordmaster2k/rpgwizard/wiki)
-
+  
 ***
 
 * **Getting Started**
+  * [What is RPGWizard?](https://github.com/swordmaster2k/rpgwizard/wiki/What-is-RPGWizard)
   * [Trying Out the Demo](https://github.com/swordmaster2k/rpgwizard/wiki/Trying-Out-the-Demo)
+  * [FAQ](https://github.com/swordmaster2k/rpgwizard/wiki/FAQ)
 
 ***
 
