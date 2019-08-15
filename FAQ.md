@@ -7,7 +7,7 @@ TODO
 ### What programming language does RPGWizard use?
 TODO
 
-### Can I make MMORPG/Online RPG?
+### Can I make a MMORPG/Online RPG?
 TODO
 
 ### Can I make a Platformer/Shooter/Puzzle/Non-RPG game with RPGWizard?
