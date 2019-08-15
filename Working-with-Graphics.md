@@ -172,7 +172,9 @@ rpgcode.registerKeyDown("SPACE", function () {
 ![](http://rpgwizard.org/tutorials/programming_guide/05_working_with_graphics/images/1-7.png)
 
 # Drawing Images
-Placing an image on the screen is also very straight forward, you simply to need to specify the (x, y) coordinates and the width and height of the image you want to draw. The image will not appear at first and is instead wrote to an off screen buffer. You have to tell the engine that it is ready to be rendered, and also when to clear it.
+>IMPORTANT: Before you can use an image you must first ensure that it has been loaded into the engine using **rpgcode.loadAssets**, only then will it be usable in your programs.
+
+Placing an image on the screen is also very straight forward, you simply to need to specify the (x, y) coordinates and the width and height of the image you want to draw by calling [rpgcode.setImage](http://rpgwizard.org/tutorials/rpgcode_api_reference/RPGcode.html#setImage). The image will not appear at first and is instead wrote to an off screen buffer. You have to tell the engine that it is ready to be rendered, and also when to clear it.
 
 ![](http://rpgwizard.org/tutorials/programming_guide/05_working_with_graphics/images/2.png)
 
@@ -207,6 +209,8 @@ rpgcode.loadAssets(assets, function() {
 ```
 
 # Animating Images
+>IMPORTANT: Before you can use an image you must first ensure that it has been loaded into the engine using **rpgcode.loadAssets**, only then will it be usable in your programs.
+
 Drawing static images is all well and good but sometimes we want them to appear more animated. We can achieve this by redrawing the screen at set intervals.
 
 In the example code below we redraw the image every 10 milliseconds at its current (x, y) location. The user can change the x location at which it will be drawn with the left or right arrows keys. This is because we register UP and DOWN key listeners, that when triggered update the x location of the image.

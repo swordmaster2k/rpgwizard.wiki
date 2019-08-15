@@ -1,65 +1,58 @@
-# Drawing Text
-Up until this point all the graphic drawing you have done had been placed on the default canvas. This canvas is created and managed by the engine itself, and is also used by the default dialog system. Creating your own canvas has the advantage of ensuring you do not affect the state of the default one. A canvas can be created using **rpgcode.createCanvas** which takes: a width, height, and string ID associated with the canvas.
+# What is a Canvas?
+A *canvas* is a element that can be used to draw graphics via code, such as text, shapes, images, and other canvases. Up until this point every drawing operation that we have shown has used the RPGWizard's **default canvas**, which is a built-in canvas that other functions in the engine may access. Sometimes you may wish to create your own canvas for things like layering a HUD or UI in your game.
 
-Every time you want to draw onto the canvas you've created you need to pass the ID to the drawing function you want to use. Canvases are expensive objects to keep in the engine's memory so you should destroy it when you've finished with it by passing the ID to **rpgcode.destroyCanvas**:
+With all of the drawing functions in the RPGCode API **if you don't specify a canvasId then it defaults to the built-in canvas**. It is not always the best idea to use the built-in canvas as the engine may access it at points and clear what you have drawn. Instead you should create your own canvases if you intend to do a lot of custom drawing.
+
+# Creating a Canvas
 
 ```javascript
-/*
- * Example of how to create a custom canvas and draw text to it. 
- */
-
+// Unique id of the canvas.
 var customCanvas = "mycanvas";
 
 // Create the canvas to draw onto.
 rpgcode.createCanvas(640, 480, customCanvas);
+```
 
+# Drawing onto a Canvas
+```javascript
 // Move to (270, 300) and draw the text "PRESS SPACE" to the screen
 rpgcode.drawText(270, 300, "PRESS SPACE", customCanvas);
 rpgcode.renderNow(customCanvas);
-
-// End the program when the spacebar is pressed
-rpgcode.registerKeyDown("SPACE", function () {
-   rpgcode.clearCanvas(customCanvas);
-   rpgcode.endProgram();
-}, false); // False here means the keyhandler should not live after this program has ended
 ```
 
-![](http://rpgwizard.org/tutorials/programming_guide/06_working_with_canvases/images/1.png)
-
-# Drawing an Image
+# Clearing a Canvas
 ```javascript
-/*
- * Example of how to create a canvas and draw an image to it.
- */
+// Clears the canvas with ID customCanvas
+rpgcode.clearCanvas(customCanvas);
+```
 
-// Game assets under in this program
-var assets = {
-    "images": [
-        "startscreen.png"
-    ]
-};
+# Combining Canvases
+```javascript
+var canvas1 = "canvas1";
+rpgcode.createCanvas(640, 480, canvas1);
 
+// ... Do some drawing on canvas1
+
+var canvas2 = "canvas2";
+rpgcode.createCanvas(100, 100, canvas2);
+// ... Do some drawing on canvas2
+
+// Draw the smaller canvas2 onto the larger canvas1
+rpgcode.drawOntoCanvas(canvas2, 0, 0, 100, 100, canvas1);
+rpgcode.renderNow(canvas1);
+```
+
+# Destroying a Canvas
+> IMPORTANT: Canvases in JavaScript can use up a lot of resources, so it is good practice to clean them up once you are finished with them by telling the engine to destroy them after.
+
+```javascript
+// Unique id of the canvas.
 var customCanvas = "mycanvas";
 
-// Load up the assets we need
-rpgcode.loadAssets(assets, function() {
-   // Create a new custom canvas with dimensions 640x480px
-   // with the ID stored in customCanvas.
-   rpgcode.createCanvas(640, 480, customCanvas);
-   
-   // Set the image onto the custom canvas starting at (0, 0)
-   // and extending up to (640, 480)
-   rpgcode.setImage("startscreen.png", 0, 0, 640, 480, customCanvas);
+// Create the canvas to draw onto.
+rpgcode.createCanvas(640, 480, customCanvas);
+// ... Do some drawing on customCanvas
 
-   // Show the contents of the custom canvas
-   rpgcode.renderNow(customCanvas);
-
-   // End the program when the spacebar is pressed
-   rpgcode.registerKeyDown("SPACE", function () {
-      rpgcode.clearCanvas(customCanvas);
-      rpgcode.endProgram();
-   }, false); // False here means the keyhandler should not live after this program has ended
-});
+// Destroys the canvas that we just created
+rpgcode.destroyCanvas(customCanvas);
 ```
-
-![](http://rpgwizard.org/tutorials/programming_guide/06_working_with_canvases/images/2.png)

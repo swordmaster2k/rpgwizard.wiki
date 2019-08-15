@@ -5,7 +5,9 @@
 ***
 
 * **Getting Started**
+  * [What is RPGWizard?](https://github.com/swordmaster2k/rpgwizard/wiki/What-is-RPGWizard)
   * [Trying Out the Demo](https://github.com/swordmaster2k/rpgwizard/wiki/Trying-Out-the-Demo)
+  * [FAQ](https://github.com/swordmaster2k/rpgwizard/wiki/FAQ)
 
 ***
 
@@ -29,6 +31,8 @@
   * [Global Variables](https://github.com/swordmaster2k/rpgwizard/wiki/Global-Variables)
   * [Working with Graphics](https://github.com/swordmaster2k/rpgwizard/wiki/Working-with-Graphics)
   * [Working with Canvases](https://github.com/swordmaster2k/rpgwizard/wiki/Working-with-Canvases)
+  * [User Input](https://github.com/swordmaster2k/rpgwizard/wiki/User-Input)
+  * [File Handling](https://github.com/swordmaster2k/rpgwizard/wiki/File-Handling)
 
 ***
 
