@@ -29,10 +29,14 @@
   * [Introduction to JavaScript](https://github.com/swordmaster2k/rpgwizard/wiki/Introduction-to-JavaScript)
   * [Asset Management](https://github.com/swordmaster2k/rpgwizard/wiki/Asset-Management)
   * [Global Variables](https://github.com/swordmaster2k/rpgwizard/wiki/Global-Variables)
-  * [Working with Graphics](https://github.com/swordmaster2k/rpgwizard/wiki/Working-with-Graphics)
-  * [Working with Canvases](https://github.com/swordmaster2k/rpgwizard/wiki/Working-with-Canvases)
+  * [Drawing Graphics](https://github.com/swordmaster2k/rpgwizard/wiki/Working-with-Graphics)
+  * [Canvases](https://github.com/swordmaster2k/rpgwizard/wiki/Working-with-Canvases)
   * [User Input](https://github.com/swordmaster2k/rpgwizard/wiki/User-Input)
   * [File Handling](https://github.com/swordmaster2k/rpgwizard/wiki/File-Handling)
+
+***
+
+* [**RPGCode API**]()
 
 ***
 
@@ -44,6 +48,16 @@
 
 ***
 
-* [**RPGCode API**]()
+* **Advanced Topics**
+  * [Gamepad Support]()
+  * [Asset Generation]()
+  * [Dynamic UI Scaling]()
+  * [Custom Modules]()
+
+***
+
+* **Example Games**
+  * [The Vent]()
+  * [The Wizard's Tower]()
 
 ***
