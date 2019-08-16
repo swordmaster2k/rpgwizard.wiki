@@ -2,6 +2,7 @@
 At the moment the RPGWizard editor officially supports: 
 * Windows Desktops
 * Linux Desktops
+
 It may be possible to run it on OSX with Java 8+ using the Linux distribution, but this has yet to be tested. 
 
 The game engine can be run inside any modern desktop or mobile browser, with the best support for Chrome/Chromium like browsers.
