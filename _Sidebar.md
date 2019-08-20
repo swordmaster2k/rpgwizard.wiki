@@ -36,7 +36,7 @@
 
 ***
 
-* [**RPGCode API**]()
+* [**RPGCode API**](http://rpgwizard.org/tutorials/rpgcode_api_reference/RPGcode.html)
 
 ***
 
@@ -49,15 +49,14 @@
 ***
 
 * **Advanced Topics**
-  * [Gamepad Support]()
-  * [Asset Generation]()
-  * [Dynamic UI Scaling]()
-  * [Custom Modules]()
+  * Gamepad Support
+  * Asset Generation
+  * Dynamic UI Scaling
+  * Custom Modules
 
 ***
 
 * **Example Games**
   * [The Vent](https://github.com/swordmaster2k/rpgwizard/wiki/The-Vent)
-  * [The Wizard's Tower]()
 
 ***

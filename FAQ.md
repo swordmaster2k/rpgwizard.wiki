@@ -1,9 +1,23 @@
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+		- [What platforms does RPGWizard support?](#what-platforms-does-rpgwizard-support)
+		- [Can I make a game without programming?](#can-i-make-a-game-without-programming)
+		- [What programming language does RPGWizard use?](#what-programming-language-does-rpgwizard-use)
+		- [Can I make a MMORPG/Online RPG?](#can-i-make-a-mmorpgonline-rpg)
+		- [Can I make a Platformer/Shooter/Puzzle/Non-RPG game with RPGWizard?](#can-i-make-a-platformershooterpuzzlenon-rpg-game-with-rpgwizard)
+		- [How do I play my game on Android/iOS?](#how-do-i-play-my-game-on-androidios)
+		- [How do I play my game on Switch/Xbox/PS4?](#how-do-i-play-my-game-on-switchxboxps4)
+		- [Can I sell my game commercially?](#can-i-sell-my-game-commercially)
+		- [How do I contribute to RPGWizard?](#how-do-i-contribute-to-rpgwizard)
+
+<!-- /TOC -->
+
 ### What platforms does RPGWizard support?
-At the moment the RPGWizard editor officially supports: 
+At the moment the RPGWizard editor officially supports:
 * Windows Desktops
 * Linux Desktops
 
-It may be possible to run it on OSX with Java 8+ using the Linux distribution, but this has yet to be tested. 
+It may be possible to run it on OSX with Java 8+ using the Linux distribution, but this has yet to be tested.
 
 The game engine can be run inside any modern desktop or mobile browser, with the best support for Chrome/Chromium like browsers.
 
