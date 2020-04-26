@@ -17,39 +17,36 @@ var assets = {
 
 
 // Text used of the intro.
-var introText = 
+var introText =
 "For as long as the villagers can remember the wizard's tower has stood upon the " +
 "grey plains. A reminder to not leave the village after dark. " +
 "Every hundred years somebody always goes missing from the village. " +
 "And the hundred years is up. " +
 "And this time is no different, apart from the fact that the girl that is missing is the " +
-"sister of a knight. " + 
+"sister of a knight. " +
 "Without delay he grabs his armour and heads to the tower.....";
 
-rpgcode.loadAssets(assets, function() {
+rpgcode.loadAssets(assets, async function() {
 
       // Specify the config for the dialog.
       var config = {
          position: "CENTER",
+         advancementKey: "E",
          nextMarkerImage: "next_marker.png",
          profileImage: rpgcode.getCharacter().graphics["PROFILE"],
          typingSound: "typing_loop.wav",
          text: introText
       };
-      
+
       // Show the intro dialog.
-      dialog.show(config, function () {
-        // Dialog has finished, do something interesting next.
-        // TODO
-      });
+      await dialog.show(config);
 
 });
 ```
 
-The default dialog system uses a single key "E" to advance the dialog a full description can be found in the table below:
-
-* **E**
-  * If there is more dialog to be shown it will trigger its display, otherwise it will close the dialog window, and trigger the supplied callback function.
+You can specify what key you would the player to have to press to advance the dialog using them
+**advancementKey** option. You can also leave this out completely from the config if you want
+the player to use mouse click as the advancement input.
 
 The dialog.show function must be passed a configuration object, and a callback function to invoke when the dialog has finished. There are only a small number of configuration options that can be set, all of them are optional excluding the text to display (for obvious reasons). You learn more about how to use and configure the dialog box from its API Reference. Below you will find a table containing a list of all the configuration options that can be set, and what they will do:
 
@@ -57,6 +54,7 @@ The dialog.show function must be passed a configuration object, and a callback f
 |-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------|----------|--------------------------------------------|---------------|
 | text            | The actual text to show in the dialog, will be automatically word wrapped, and split across several boxes if it is too long for a single box. | Yes      | Hello world!                               | N/A           |
 | position        | Specifies the general position the dialog box will appear at on the screen.                                                                   | No       | TOP, CENTER, BOTTOM                        | BOTTOM        |
+| advancementKey  | If set the user must press the specified key on the keyboard to advance the dialog, otherwise it defaults to mouse click                      | No       | E, Q, X                                    | Left M. Click |
 | nextMarkerImage | The image file to load and use as the dialog flashing next marker.                                                                            | No       | next_marker.png                            | N/A           |
 | profileImage    | The image file to load and use as the speaker's profile image.                                                                                | No       | rpgcode.getCharacter().graphics["PROFILE"] | N/A           |
 | typingSound     | The sound file to play will the text is being drawn.                                                                                          | No       | typing_loop.wav                            | N/A           |

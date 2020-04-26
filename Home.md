@@ -13,6 +13,6 @@ Join the discussion over on Discord: [RPGWizard Discord](https://discord.gg/tFfn
 ### Getting Started
 Check out our YouTube channel where we are building up a **Getting Started Playlist**.
 
-YouTube: [RPGWizard YouTube](https://www.youtube.com/channel/UCmu0wCrVtiN6A6-Z_AL5JMA/featured)
+YouTube: [RPGWizard YouTube](https://www.youtube.com/channel/UCmu0wCrVtiN6A6-Z_AL5JMA/playlists)
 
 [![Getting started](https://img.youtube.com/vi/KZra59BGpMs/0.jpg)](https://www.youtube.com/watch?v=KZra59BGpMs)

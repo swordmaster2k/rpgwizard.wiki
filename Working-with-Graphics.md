@@ -194,8 +194,8 @@ var assets = {
 // Load up the assets we need
 rpgcode.loadAssets(assets, function() {
    // Set the image onto the default canvas starting at (0, 0)
-   // and extending up to (640, 480)
-   rpgcode.setImage("startscreen.png", 0, 0, 640, 480);
+   // and extending up to (640, 480), with a rotation of 0
+   rpgcode.drawImage("startscreen.png", 0, 0, 640, 480, 0);
 
    // Show the contents of the default canvas
    rpgcode.renderNow();
@@ -252,7 +252,7 @@ rpgcode.loadAssets(assets, function() {
 
         // Render the image at its current location
         rpgcode.clearCanvas();
-        rpgcode.setImage("cure_orb.png", x, y, 100, 100);
+        rpgcode.drawImage("cure_orb.png", x, y, 100, 100, 0);
         rpgcode.renderNow();
     }, true);
 
